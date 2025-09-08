@@ -1,0 +1,124 @@
+body {
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	background-color: #e0f2f7; /* Um azul claro suave */
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	margin: 0;
+	padding: 20px;
+	box-sizing: border-box;
+}
+
+.container {
+	background-color: #ffffff;
+	padding: 35px;
+	border-radius: 10px;
+	box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+	width: 100%;
+	max-width: 450px;
+	box-sizing: border-box;
+}
+
+h2 {
+	color: #2196f3; /* Azul mais vibrante */
+	text-align: center;
+	margin-bottom: 30px;
+	font-size: 1.8em;
+	border-bottom: 2px solid #e0f2f7;
+	padding-bottom: 10px;
+}
+
+.form-group {
+	margin-bottom: 25px;
+}
+
+.form-group label {
+	display: block;
+	margin-bottom: 10px;
+	font-weight: bold;
+	color: #424242;
+	font-size: 1.1em;
+}
+
+.form-group input[type="text"] {
+	width: calc(100% - 22px);
+	/* Ajusta largura considerando padding e border */
+	padding: 12px;
+	border: 1px solid #bbdefb; /* Azul claro para a borda */
+	border-radius: 6px;
+	font-size: 1em;
+	box-sizing: border-box;
+	transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input[type="text"]:focus {
+	border-color: #2196f3; /* Azul vibrante ao focar */
+	outline: none;
+	box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.25);
+}
+
+.form-button {
+	background-color: #4CAF50; /* Verde vibrante */
+	color: white;
+	padding: 12px 25px;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+	font-size: 1.1em;
+	font-weight: bold;
+	transition: background-color 0.3s ease, transform 0.2s ease;
+	width: 100%;
+}
+
+.form-button:hover {
+	background-color: #45a049; /* Verde mais escuro no hover */
+	transform: translateY(-2px);
+}
+
+.lista-usuarios {
+	margin-top: 35px;
+	border-top: 1px solid #e0f2f7;
+	padding-top: 25px;
+}
+
+.lista-usuarios h3 {
+	color: #2196f3;
+	margin-bottom: 20px;
+	text-align: center;
+	font-size: 1.5em;
+}
+
+.lista-usuarios ul {
+	list-style: none;
+	padding: 0;
+	max-height: 200px; /* Limita a altura da lista */
+	overflow-y: auto; /* Adiciona scroll se a lista for muito grande */
+	border: 1px solid #bbdefb;
+	border-radius: 6px;
+	background-color: #e3f2fd; /* Azul muito claro para o fundo da lista */
+}
+
+.lista-usuarios li {
+	background-color: #ffffff;
+	padding: 12px 15px;
+	margin: 5px; /* Margem entre os itens */
+	border-radius: 5px;
+	color: #333;
+	font-size: 1.05em;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.lista-usuarios li:nth-child(even) {
+	background-color: #f0f8ff; /* Fundo diferente para linhas pares */
+}
+
+.message-error {
+	color: #d32f2f; /* Vermelho escuro para mensagens de erro */
+	font-size: 0.9em;
+	margin-top: 5px;
+	display: block;
+}

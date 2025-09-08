@@ -1,0 +1,222 @@
+/* Importação da fonte do Google Fonts (opcional, se você incluiu no HTML) */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+/* Estilos Globais */
+body {
+    font-family: 'Roboto', sans-serif; /* Usa a fonte Roboto, com fallback para sans-serif */
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f7f6; /* Fundo suave */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Alinha o conteúdo ao topo, não centraliza verticalmente */
+    min-height: 100vh; /* Garante que o body ocupe toda a altura da viewport */
+    box-sizing: border-box; /* Inclui padding e borda no tamanho total */
+}
+
+.container {
+    max-width: 900px;
+    width: 100%; /* Garante que o container ocupe a largura máxima definida */
+    margin: 20px auto; /* Centraliza o container e dá espaço */
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos de Cabeçalho (Profile Header) */
+.profile-header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Torna a imagem redonda */
+    object-fit: cover; /* Garante que a imagem preencha o espaço sem distorcer */
+    margin-bottom: 15px;
+    border: 4px solid #007bff; /* Borda ao redor da foto */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.profile-header h1 {
+    font-size: 2.8em;
+    color: #2c3e50; /* Cor mais escura para o nome */
+    margin-bottom: 5px;
+    font-weight: 700; /* Negrito para o nome */
+}
+
+.tagline {
+    font-size: 1.3em;
+    color: #555;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin: 5px 0;
+    font-size: 0.95em;
+    color: #666;
+}
+
+.contact-info a {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+/* Estilos de Seções */
+.section-block {
+    margin-bottom: 30px;
+    padding-top: 20px;
+    border-top: 1px dashed #eee; /* Linha tracejada para separar seções */
+}
+
+.section-block:first-of-type {
+    border-top: none; /* Remove a linha da primeira seção (Sobre Mim) */
+}
+
+h2 {
+    font-size: 2em;
+    color: #007bff; /* Azul vibrante para títulos de seção */
+    border-bottom: 2px solid #007bff; /* Sublinhado para títulos */
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    text-transform: uppercase; /* Títulos em maiúsculas */
+    letter-spacing: 1px; /* Espaçamento entre letras */
+}
+
+/* Estilos para Itens de Experiência e Educação */
+.job-item, .education-item, .project-item {
+    margin-bottom: 25px;
+    background-color: #f9f9f9;
+    padding: 15px 20px;
+    border-left: 5px solid #007bff; /* Barra lateral para destaque */
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.job-item h3, .education-item h3, .project-item h3 {
+    font-size: 1.4em;
+    color: #2c3e50;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.job-title, .degree-info {
+    font-size: 1.1em;
+    color: #555;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.job-dates, .education-dates {
+    font-size: 0.95em;
+    color: #777;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.job-item ul {
+    list-style: disc; /* Marcadores de lista */
+    margin-left: 20px;
+    padding: 0;
+}
+
+.job-item li {
+    margin-bottom: 8px;
+    font-size: 1em;
+    color: #444;
+}
+
+/* Estilos para Habilidades */
+.skills-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap; /* Permite que as habilidades quebrem a linha */
+    gap: 10px; /* Espaço entre os itens */
+}
+
+.skills-list li {
+    background-color: #e6f2ff; /* Fundo claro para cada habilidade */
+    color: #007bff;
+    padding: 8px 15px;
+    border-radius: 20px; /* Bordas arredondadas */
+    font-size: 0.9em;
+    font-weight: 500;
+    border: 1px solid #b3d9ff;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.skills-list li:hover {
+    background-color: #007bff;
+    color: #fff;
+    transform: translateY(-2px); /* Efeito de elevação ao passar o mouse */
+}
+
+/* Estilos para Projetos */
+.project-description {
+    font-size: 1em;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.project-links a {
+    color: #007bff;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+.project-links a:hover {
+    text-decoration: underline;
+}
+
+/* Estilos de Rodapé */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    font-size: 0.9em;
+    color: #777;
+}
+
+/* Responsividade Básica */
+@media (max-width: 768px) {
+    .container {
+        margin: 10px;
+        padding: 20px;
+    }
+
+    .profile-header h1 {
+        font-size: 2em;
+    }
+
+    .tagline {
+        font-size: 1em;
+    }
+
+    h2 {
+        font-size: 1.8em;
+    }
+
+    .job-item h3, .education-item h3, .project-item h3 {
+        font-size: 1.2em;
+    }
+
+    .skills-list {
+        justify-content: center; /* Centraliza as habilidades em telas menores */
+    }
+}
